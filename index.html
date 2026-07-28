@@ -6,9 +6,206 @@
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
     <title>Cloning Tailwing Landing Page</title>
   </head>
-  <body>
-    <h1 class="text-3xl font-bold underline">
-      Hello world!
-    </h1>
-  </body>
+ <body>
+    <!-- Our Patient Says Section -->
+    <Section>
+        <div class="bg-cover bg-center min-h-screen" style="background-image: url(./collab_images/bg_3.jpg);">
+            <div class="text-center mb-9">
+                <p class="text-sm text-white pt-15">READ TESTIMONIALS</p>
+                <h3 class="text-5xl font-bold text-white">Our Patient Says</h3>
+            </div>
+            <div class="w-[90%] grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5 mx-auto">
+                <div class="text-center">
+                    <img class="w-30 mx-auto rounded-full" src="./collab_images/person_1.jpg" alt="">
+                    <p class="text-gray-200">Far far away, behind the ward mountains, far from the countries Vokalia and Consonontia, there live the blind texts.</p>
+                    <h4 class="text-white">Jeff Freshman</h4>
+                    <p class="text-gray-200">PATIENTS</p>
+                </div>
+                <div class="text-center">
+                    <img class="w-30 mx-auto rounded-full" src="./collab_images/person_2.jpg" alt="">
+                    <p class="text-gray-200">Far far away, behind the ward mountains, far from the countries Vokalia and Consonontia, there live the blind texts.</p>
+                    <h4 class="text-white">Jeff Freshman</h4>
+                    <p class="text-gray-200">PATIENTS</p>
+                </div>
+                <div class="text-center" class="mx-auto">
+                    <img class="w-30 mx-auto rounded-full" src="./collab_images/person_3.jpg" alt="">
+                    <p class="text-gray-200">Far far away, behind the ward mountains, far from the countries Vokalia and Consonontia, there live the blind texts.</p>
+                    <h4 class="text-white">Jeff Freshman</h4>
+                    <p class="text-gray-200">PATIENTS</p>
+                </div>
+            </div>
+        </div>
+    </Section>
+    <!-- Contact Us Section -->
+    <section>
+        <div class="text-center">
+            <div>
+                <h1 class="text-5xl mt-15 font-bold mb-4">Contact Us</h1>
+            </div>
+            <div class="mb-20 text-lg text-gray-500">
+                <p>Far far away, behind the word mountains, far from the countries Vokalia <br> and Consonantia</p>
+            </div>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4 mx-15">
+            <div class="bg-gray-100 rounded-xl p-6 text-center">
+                <div class="w-20 h-20 bg-white rounded-full flex items-center justify-center mx-auto">
+                    <img class="w-10 h-10 object-cover" src="./collab_images/map.png" alt="">
+                </div>
+                <h4 class="my-5 text-gray-500">ADDRESS</h4>
+                <p class="mb-4 text-gray-500">198 West 21th Street, Suite 721 New York NY 10016</p>
+            </div>
+            <div class="bg-gray-100 rounded-xl p-6 text-center">
+                <div class="w-20 h-20 bg-white rounded-full flex items-center justify-center mx-auto">
+                    <img class="w-10 h-10 object-cover" src="./collab_images/call.png" alt="">
+                </div>
+                <h4 class="my-5">CONTACT NUMBER</h4>
+                <a class="mb-4" href="#">+1235 57543 321</a>
+            </div>
+            <div class="bg-gray-100 rounded-xl p-6 text-center">
+                <div class="w-20 h-20 bg-white rounded-full flex items-center justify-center mx-auto">
+                    <img class="w-10 h-10 object-cover" src="./collab_images/telegram.png" alt="">
+                </div>
+                <h4 class="my-5">EMAIL ADDRESS</h4>
+                <a class="mb-4" href="#">info.reworkspace.com</a>
+            </div>
+            <div class="bg-gray-100 rounded-xl p-6 text-center">
+                <div class="w-20 h-20 bg-white rounded-full flex items-center justify-center mx-auto">
+                    <img class="w-10 h-10 object-cover" src="./collab_images/globe-earth.png" alt="">
+                </div>
+                <h4 class="my-5">WEBSITE</h4>
+                <a class="mb-4" href="#">reworkspace.com</a>
+            </div>
+        </div>
+    </section>
+    <!-- Form Section -->
+    <section>
+        <div class="w-[90%] mx-auto my-15">
+            <div class="grid grid-cols-1 lg:grid-cols-2">
+                <div class="bg-gray-100 w-full pt-40 px-20">
+                    <img class="w-10 mx-auto" src="./collab_images/warning.png" alt="">
+                    <h2 class="text-2xl mb-4">Oops! Something went wrong.</h2>
+                    <p>This page didn't load Google Maps correctly. See the JavaScript console for technical details.</p>
+                </div>
+                <div class="bg-gray-50 max-w-md pl-10 w-full">
+                    <div class="p-8 mx-auto">
+                        <input class="w-full p-3 border border-gray-300 my-3 w-5o rounded-lg" type="text" placeholder="Your Name">
+                        <input class="w-full p-3 border border-gray-300 my-3 rounded-lg" type="email" placeholder="Your Email">
+                        <input class="w-full p-3 border border-gray-300 my-3 rounded-lg" type="text" placeholder="Subject">
+                        <textarea class="w-full p-3 h-30 border border-gray-300 my-3 rounded-lg" name="Message" id="">Message</textarea>
+                        <button class="rounded-lg border bg-orange-500 text-white w-40 h-10 mx-auto">Send Message</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- The Footer Section -->
+    <section class="pt-20 bg-cover bg-center min-h-screen" style="background-image: url(./images/footer-bg.jpg);">
+        <div class="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-5 gap-4 mx-15">
+            <div>
+                <h2 class="mx-auto mb-6 pl-5 text-2xl">Mediplus</h2>
+                <p class="p-5">Mediplus Far far away, behind the word mountains, far from the countries.</p>
+                <div class="gap-5 flex items-center justify-center mx-auto">
+                    <img class="w-10 h-10 object-cover" src="./collab_images/twitter (1).png" alt="">
+                    <img class="w-10 h-10 object-cover" src="./collab_images/communication.png" alt="">
+                    <img class="w-10 h-10 object-cover" src="./collab_images/instagram (1).png" alt="">
+                </div>
+            </div>
+            <div>
+                <h2 class="mx-auto mb-6 text-2xl">Departments</h2>
+                <div class="flex align-center text-blue-700">
+                    <a href="#"><img class="w-5 h-10 object-contain" src="./collab_images/right-arrow.png" alt=""></a>
+                    <li class="list-none pt-2 pl-3"><a href="#">Neurology</a></li>
+                </div>
+                <div class="flex align-center text-blue-700">
+                    <a href="#"><img class="w-5 h-10 object-contain" src="./collab_images/right-arrow.png" alt=""></a>
+                    <li class="list-none pt-2 pl-3"><a href="#">Opthalmology</a></li>
+                </div>
+                <div class="flex align-center text-blue-700">
+                    <a href="#"><img class="w-5 h-10 object-contain" src="./collab_images/right-arrow.png" alt=""></a>
+                    <li class="list-none pt-2 pl-3"><a href="#">Nuclear Magnetic</a></li>
+                </div>
+                <div class="flex align-center text-blue-700">
+                    <a href="#"><img class="w-5 h-10 object-contain" src="./collab_images/right-arrow.png" alt=""></a>
+                    <li class="list-none pt-2 pl-3"><a href="#">Surgical</a></li>
+                </div>
+                <div class="flex align-center text-blue-700">
+                    <a href="#"><img class="w-5 h-10 object-contain" src="./collab_images/right-arrow.png" alt=""></a>
+                    <li class="list-none pt-2 pl-3"><a href="#">Cardiology</a></li>
+                </div>
+                <div class="flex align-center text-blue-700">
+                    <a href="#"><img class="w-5 h-10 object-contain" src="./collab_images/right-arrow.png" alt=""></a>
+                    <li class="list-none pt-2 pl-3"><a href="#">Denter</a></li>
+                </div>
+            </div>
+            <div>
+                <h2 class="mx-auto mb-6 text-2xl">Links</h2>
+                <div class="flex align-center text-blue-700">
+                    <a href="#"><img class="w-5 h-10 object-contain" src="./collab_images/right-arrow.png" alt=""></a>
+                    <li class="list-none pt-2 pl-3"><a href="#">Home</a></li>
+                </div>
+                <div class="flex align-center text-blue-700">
+                    <a href="#"><img class="w-5 h-10 object-contain" src="./collab_images/right-arrow.png" alt=""></a>
+                    <li class="list-none pt-2 pl-3"><a href="#">About</a></li>
+                </div>
+                <div class="flex align-center text-blue-700">
+                    <a href="#"><img class="w-5 h-10 object-contain" src="./collab_images/right-arrow.png" alt=""></a>
+                    <li class="list-none pt-2 pl-3"><a href="#">Departments</a></li>
+                </div>
+                <div class="flex align-center text-blue-700">
+                    <a href="#"><img class="w-5 h-10 object-contain" src="./collab_images/right-arrow.png" alt=""></a>
+                    <li class="list-none pt-2 pl-3"><a href="#">Doctors</a></li>
+                </div>
+                <div class="flex align-center text-blue-700">
+                    <a href="#"><img class="w-5 h-10 object-contain" src="./collab_images/right-arrow.png" alt=""></a>
+                    <li class="list-none pt-2 pl-3"><a href="#">Blog</a></li>
+                </div>
+                <div class="flex align-center text-blue-700">
+                    <a href="#"><img class="w-5 h-10 object-contain" src="./collab_images/right-arrow.png" alt=""></a>
+                    <li class="list-none pt-2 pl-3"><a href="#">Pricing</a></li>
+                </div>
+                <div class="flex align-center text-blue-700">
+                    <a href="#"><img class="w-5 h-10 object-contain" src="./collab_images/right-arrow.png" alt=""></a>
+                    <li class="list-none pt-2 pl-3"><a href="#">Contact</a></li>
+                </div>
+            </div>
+            <div>
+                <h2 class="mx-auto mb-6 text-2xl">Services</h2>
+                <div class="flex align-center text-blue-700">
+                    <a href="#"><img class="w-5 h-10 object-contain" src="./collab_images/right-arrow.png" alt=""></a>
+                    <li class="list-none pt-2 pl-3"><a href="#">Emergency Services</a></li>
+                </div>
+                <div class="flex align-center text-blue-700">
+                    <a href="#"><img class="w-5 h-10 object-contain" src="./collab_images/right-arrow.png" alt=""></a>
+                    <li class="list-none pt-2 pl-3"><a href="#">Qualified Doctors</a></li>
+                </div>
+                <div class="flex align-center text-blue-700">
+                    <a href="#"><img class="w-5 h-10 object-contain" src="./collab_images/right-arrow.png" alt=""></a>
+                    <li class="list-none pt-2 pl-3"><a href="#">Outdoors Checkup</a></li>
+                </div>
+                <div class="flex align-center text-blue-700">
+                    <a href="#"><img class="w-5 h-10 object-contain" src="./collab_images/right-arrow.png" alt=""></a>
+                    <li class="list-none pt-2 pl-3"><a href="#">24 Hours Services</a></li>
+                </div>
+            </div>
+            <div>
+                <h2 class="mx-auto mb-5 text-2xl">Have a Question</h2>
+                <div class="flex align-center">
+                    <img class="w-5 h-10 object-contain" src="./collab_images/map.png" alt="">
+                    <li class="list-none pt-2 pl-5">203 Fake St. Mountain View, San Francisco, California, USA</li>
+                </div>
+                <div class="flex align-center text-blue-700">
+                    <a href="#"><img class="w-5 h-10 object-contain" src="./collab_images/call.png" alt=""></a>
+                    <li class="list-none pt-2 pl-5"><a href="#">+2 392 3929 210</a></li>
+                </div>
+                <div class="flex align-center text-blue-700">
+                    <a href="#"><img class="w-5 h-10 object-contain" src="./collab_images/email.png" alt=""></a>
+                    <li class="list-none pt-2 color-blue pl-5"><a href="#">info@reworkspace.com</a></li>
+                </div>
+            </div>
+            <div class="flex align-center justify-center mx-auto my-20 text-lg">
+                <p>Copyright ©2026 All rights reserved | This template is made with ❤️by <a class="text-blue-700" href="#">Colorlib</a></p>
+            </div>
+        </div>
+    </section>
+</body>
 </html>
